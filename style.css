@@ -40,7 +40,7 @@ body {
     font-weight: bold;
 }
 
-.Table {
+.table {
     position: relative;
     width: 450px;
     height: 300px;
@@ -53,6 +53,34 @@ body {
     background-size: cover;
     border-radius: 4px;
     box-shadow: rgba(0, 0, 0, 0.5) 0px 10px 25px;
+}
+
+.drawer {
+    position: absolute;
+    background-color: #5a3805;
+    background-image: url(https://png.pngtree.com/png-vector/20230531/ourmid/pngtree-wood-texture-pattern-illustration-vector-png-image_7115655.png);
+    background-size: cover;
+    border: 4px solid #442a03;
+    border-radius: 6px;
+    padding: 16px;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+    color: #daa85a;
+    transition: transform 0.35s ease;
+    z-index: -1;
+}
+
+.drawer-left {
+  top: 50%;
+  left: -20px;
+  width: 300px;
+  height: 250px;
+  transform: translateY(-50%);
+}
+
+.drawer-left:hover {
+  transform: translate(-80%, -50%);
 }
 
 footer {
