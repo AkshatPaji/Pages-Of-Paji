@@ -41,13 +41,13 @@ body {
 }
 
 .table {
-    position: relative;
     width: 450px;
     height: 300px;
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
+    z-index: 1;
     background-color: #5a3805;
     background-image: url(https://png.pngtree.com/png-vector/20230515/ourmid/pngtree-graphic-wood-texture-background-illustration-vector-png-image_7098160.png);
     background-size: cover;
@@ -73,7 +73,7 @@ body {
 
 .drawer-left {
   top: 50%;
-  left: -20px;
+  left: -5%;
   width: 300px;
   height: 250px;
   transform: translateY(-50%);
@@ -81,6 +81,40 @@ body {
 
 .drawer-left:hover {
   transform: translate(-80%, -50%);
+}
+
+.drawer-top {
+  top: -20px;
+  width: 400px;
+  height: 200px;
+  transform: translateX(6%);
+}
+
+.drawer-top:hover {
+  transform: translate(6%, -70%);
+}
+
+.drawer-bottom {
+  top: 40%;
+  width: 400px;
+  height: 200px;
+  transform: translateX(6%);
+}
+
+.drawer-bottom:hover {
+  transform: translate(6%, 70%);
+}
+
+.drawer-right {
+  top: 50%;
+  left: 38%;
+  width: 300px;
+  height: 250px;
+  transform: translateY(-50%);
+}
+
+.drawer-right:hover {
+  transform: translate(80%, -50%);
 }
 
 footer {
