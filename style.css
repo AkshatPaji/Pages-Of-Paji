@@ -1,3 +1,4 @@
+
 body {
     margin: 0;
     min-height: 100vh;
@@ -73,58 +74,130 @@ body {
     font-family: 'Courier New', Courier, monospace;
     font-size: 18px;
     color: #daa85a;
+    display: flex;
+    flex-direction: column;
     transition: transform 0.35s ease;
     z-index: -1;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.drawer::-webkit-scrollbar {
+    display: none; 
+}
+
+.drawer p {
+    margin-top: 0px;
 }
 
 .drawer-left {
-  top: 50%;
-  left: -5%;
-  width: 340px;
-  height: 250px;
-  transform: translateY(-50%);
+    top: 50%;
+    left: -5%;
+    width: 340px;
+    height: 250px;
+    transform: translateY(-50%);
+    align-items: flex-start;
+    justify-content: center;
+    text-align: left;
+}
+
+.drawer-left p {
+    max-width: 300px;
+}
+
+.drawer-left h1 {
+    margin-top: 40%;
+}
+
+.drawer a {
+    color: #daa85a;
+    text-decoration: none;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 16px;
+    font-weight: bold;
 }
 
 .drawer-left:hover,
-.drawer-left:target{
-  transform: translate(-90%, -50%);
+.drawer-left:target {
+    transform: translate(-85%, -50%);
 }
 
 .drawer-top {
-  top: -20px;
-  width: 400px;
-  height: 200px;
-  transform: translateX(6%);
+    top: -20px;
+    width: 400px;
+    height: 200px;
+    transform: translateX(6%);
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+}
+
+.drawer-top p {
+    max-width: 380px;
+}
+
+.drawer-top a {
+    margin-bottom: 30px;
+}
+
+.drawer-top h1 {
+    margin-top: 0;
 }
 
 .drawer-top:hover,
 .drawer-top:target {
-  transform: translate(6%, -70%);
+    transform: translate(6%, -70%);
 }
 
 .drawer-bottom {
-  top: 40%;
-  width: 400px;
-  height: 200px;
-  transform: translateX(6%);
+    top: 40%;
+    width: 400px;
+    height: 200px;
+    transform: translateX(6%);
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+}
+
+.drawer-bottom p {
+    max-width: 380px;
+    margin-bottom: 10px;
 }
 
 .drawer-bottom:hover,
 .drawer-bottom:target {
-  transform: translate(6%, 70%);
+    transform: translate(6%, 70%);
 }
 
 .drawer-right {
-  top: 50%;
-  left: 38%;
-  width: 340px;
-  height: 250px;
-  transform: translateY(-50%);
+    top: 50%;
+    left: 30%;
+    width: 340px;
+    height: 250px;
+    transform: translateY(-50%);
+    align-items: flex-end;
+    justify-content: center;
+    text-align: right;
 }
 
 .drawer-right:hover,
 .drawer-right:target {
-  transform: translate(80%, -50%);
+    transform: translate(80%, -50%);
+}
+.drawer-right h1 {
+    margin-top: 40%;
+}
+
+.drawer-right p {
+    max-width: 270px;
+    text-align: right;
+}
+
+#Tgelf {
+    background-image: linear-gradient(rgba(54, 35, 7, 0.65), rgba(54, 35, 7, 0.65)), url("TGELF.jpeg");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 footer {
