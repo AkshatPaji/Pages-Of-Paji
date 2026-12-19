@@ -7,6 +7,10 @@ Made using HTML and CSS.
 
 Spent quite some time getting the positioning, alignment and layering of the desk and drawers right. first time i found web easy. yesss i m shocked
 
+## Foto
+![Uploading image.png…]()
+
+
 ## AI Usage
 Used a bit of AI help for fixing alignment issues, drawer positioning and desk layering (z-index). The rest of the design and implementation was done by me.
 
