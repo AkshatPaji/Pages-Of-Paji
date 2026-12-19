@@ -20,7 +20,7 @@ cd Pages-Of-Paji
 Open `index.html` in your browser.
 
 ## Live Website
-Link coming soon!
+[here ya go](https://akshatpaji.github.io/Pages-Of-Paji/)
 
 #### hehe note
 well well well is this a portfolio or a memory desk? we may never know hahah.
