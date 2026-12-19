@@ -8,8 +8,7 @@ Made using HTML and CSS.
 Spent quite some time getting the positioning, alignment and layering of the desk and drawers right. first time i found web easy. yesss i m shocked
 
 ## Foto
-![Uploading image.png…]()
-
+<img width="1913" height="938" alt="image" src="https://github.com/user-attachments/assets/c4a1ef5c-221e-49ad-8c68-314f91279559" />
 
 ## AI Usage
 Used a bit of AI help for fixing alignment issues, drawer positioning and desk layering (z-index). The rest of the design and implementation was done by me.
