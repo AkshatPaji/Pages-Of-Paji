@@ -9,4 +9,18 @@ body {
     width: 100%;
     height: 50px;
     background-color: #362307;
+    display: flex;
+    align-items: center;
+}
+
+.main-title {
+    color: #daa85a;
+    margin-left: 20px;
+    text-decoration: none;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 30px;
+}
+
+.main-title:hover {
+    text-decoration: underline;
 }
